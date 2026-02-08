@@ -45,12 +45,3 @@ pip install "template[option_1] @ git+https://github.com/EricApgar/template.git>
 ```
 pip install "template[option_1, option_2] @ git+https://github.com/EricApgar/template.git>@<release tag>"
 ```
-
-
-
-
-
-
-```
-pip install git+<full path to GitHub Repo>@<release tag>
-```
